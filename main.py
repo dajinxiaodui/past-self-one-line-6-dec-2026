@@ -13,9 +13,10 @@ explanation, no second line, no hedging.
 import os
 
 LINE = (
-    "Hey, it's future you: that 10x SOL long at $212 you're about to "
-    "open liquidates your whole stack by morning \u2014 close it, "
-    "delete the app, go to bed."
+    "Future you here: that 10x SOL long at $212 you're about to "
+    "open wipes your whole stack by morning \u2014 close it now, "
+    "delete the app, and go to bed before you talk yourself back "
+    "into it."
 )
 
 
